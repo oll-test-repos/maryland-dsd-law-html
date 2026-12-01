@@ -1,20 +1,22 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-11-25",
-      "codified-date": "2026-11-28",
+      "build-date": "2026-12-01",
+      "ci-build-number": "1.0.303",
+      "ci-project": "oll-tests-repos/maryland-dsd-law-xml",
+      "codified-date": "2026-12-01",
       "platform": {
-        "reproducible": "true",
-        "version": "2.23.6"
+        "reproducible": "false",
+        "version": "2.23.7.dev972"
       },
       "publication": "publication/2026-11-24",
       "repositories": [
         {
-          "commit": "6e5d57bb0c30d9c4a049ae55687c74120538fc41",
+          "commit": "36295c8f46771b82226909837efdc0bf0785dded",
           "name": "maryland-dsd/law-xml"
         },
         {
-          "commit": "2c3ea7fa0bd4843126550e784b0a4f1840af96d4",
+          "commit": "84d72d611bab69a55ce4cae4592db8e467135449",
           "name": "maryland-dsd/law-xml-codified"
         }
       ],
@@ -24,11 +26,11 @@
     },
     "canonical-urls": {
       "html": "http://regs.maryland.gov/",
-      "html-bulk": "https://github.com/maryland-dsd/law-html",
+      "html-bulk": "https://github.com/oll-test-repos/maryland-dsd-law-html",
       "html-cc0-bulk": "https://github.com/maryland-dsd/law-html-cc0",
-      "law-git": "https://github.com/maryland-dsd/law.git",
-      "static-assets": "https://github.com/maryland-dsd/law-static-assets",
-      "xml-bulk": "https://github.com/maryland-dsd/law-xml-codified",
+      "law-git": "git@github.com:oll-test-repos/maryland-dsd-law.git",
+      "static-assets": "https://github.com/oll-test-repos/maryland-dsd-law-static-assets",
+      "xml-bulk": "https://github.com/oll-test-repos/maryland-dsd-law-xml",
       "xml-cc0-bulk": "https://github.com/maryland-dsd/law-xml-codified-cc0"
     },
     "contact": {
@@ -48,7 +50,7 @@
         "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       },
       {
-        "after-date": "2027-05-27",
+        "after-date": "2027-05-30",
         "days-after-publication": "180",
         "license": "CC0-1.0",
         "rights": "<p>This version of the laws and codes on this website is dedicated to the public domain under the <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> license.</p>",
